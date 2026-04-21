@@ -1,16 +1,21 @@
-import express from 'express';
-// import routes from './routes';
-// import {errorHandler} from './middlewares/errorHandler';
+import app from './app';
+import prisma from './database/prismaClient';
 
-const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT ?? 3000;
 
-app.use(express.json());
+async function bootstrap(): Promise<void> {
+    try {
+        await prisma.$connect();
+        console.info("[Server] Connected to the database successfully.");
+        
+        app.listen(PORT, () => {
+            console.info(`[Server] Server is running on port ${PORT}.`);
+        });
+    } catch (error) {
+        console.error("[Server] Failed to connect to the database:", error);
+        await prisma.$disconnect();
+        process.exit(1);
+    }
+}   
 
-app.get('/', (req, res) => {
-  res.json({ message: 'API de Filmes' });
-});
-
-app.listen(PORT, () => {
-  console.log(`Servidor rodando na porta ${PORT}`);
-});
+bootstrap();
