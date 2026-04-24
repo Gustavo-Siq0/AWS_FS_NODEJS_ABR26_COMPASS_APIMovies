@@ -18,13 +18,17 @@ services:
   api:
     build:
       context: .
-      target: production
+      target: builder
     container_name: movies_api
     restart: unless-stopped
     ports:
       - "${PORT:-3000}:3000"
     env_file:
       - .env.development
+    volumes:
+      - ./src:/app/src
+      - ./prisma:/app/prisma
+    command: sh -c "npx prisma migrate deploy && npm run dev"
     depends_on:
       db:
         condition: service_healthy
