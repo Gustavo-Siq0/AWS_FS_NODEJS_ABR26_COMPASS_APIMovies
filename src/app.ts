@@ -1,7 +1,7 @@
 import express from 'express';
-import movieRoutes from './routes/movieRoutes';
-import movieDirector from './routes/movieDirectorRoutes';
-import {errorHandler} from './middlewares/errorHandler';
+import movieRouter from './routes/movies.routes';
+import directorRouter from './routes/director.routes';
+import {errorHandler} from './middlewares/errorHandler.middleware';
 
 const app = express();
 
@@ -11,8 +11,8 @@ app.get("/health", (_req, res) => {
     res.status(200).json({ status: "ok" });
 });
 
-app.use('/movies', movieRoutes);
-app.use('/directors', movieDirector);
+app.use('/movies', movieRouter);
+app.use('/directors', directorRouter);
 
 app.use(errorHandler);
 
