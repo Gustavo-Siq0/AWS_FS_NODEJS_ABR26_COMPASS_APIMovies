@@ -1,0 +1,540 @@
+{
+  "info": {
+    "_postman_id": "8e81853e-c120-405f-a5c3-6d6924217fe3",
+    "name": "api_movies",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54178313",
+    "_collection_link": "https://go.postman.co/collection/54178313-8e81853e-c120-405f-a5c3-6d6924217fe3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Diretor Requests",
+      "item": [
+        {
+          "name": "Create Director",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyODIyMDI0LWZhMjNmNjBhNGRhZWUzYmNlZGU4YWJiMDU2OTMzOGNiIiwiaXNzIjoiaHR0cDpcL1wvd3d3LnBsdXJpY29ubmVjdC5jb20uYnIiLCJhdWQiOiJodHRwOlwvXC93d3cucGx1cmljb25uZWN0LmNvbS5iciIsImV4cCI6MTc3NjI4OTUyMywicGFydG5lcl9pZCI6MTYsImluc3RfY29kaWdvIjoiMTUxMjMiLCJ1c3VhX2lkIjoiMjgyMjAyNCIsImluc3RfdXN1YV9pZCI6IjI3NjM4OTciLCJ1c3VhX3RpcG9faWQiOiI0IiwicGFyY19wZXJmX2lkIjpudWxsfQ.wUlZhr9y3NEOUdMvQNIqtkISqUN45wBxQEtfJ1pUVfU"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Inst-Codigo",
+                "value": "15059"
+              },
+              {
+                "key": "Origin",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br"
+              },
+              {
+                "key": "Referer",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br/"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-site"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "Usua-Tipo-Id",
+                "value": "2"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"macOS\""
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Alan Parker\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local3000}}/directors",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "directors"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find All Director",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local3000}}/directors",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "directors"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find One Director",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyODIyMDI0LWZhMjNmNjBhNGRhZWUzYmNlZGU4YWJiMDU2OTMzOGNiIiwiaXNzIjoiaHR0cDpcL1wvd3d3LnBsdXJpY29ubmVjdC5jb20uYnIiLCJhdWQiOiJodHRwOlwvXC93d3cucGx1cmljb25uZWN0LmNvbS5iciIsImV4cCI6MTc3NjI4OTUyMywicGFydG5lcl9pZCI6MTYsImluc3RfY29kaWdvIjoiMTUxMjMiLCJ1c3VhX2lkIjoiMjgyMjAyNCIsImluc3RfdXN1YV9pZCI6IjI3NjM4OTciLCJ1c3VhX3RpcG9faWQiOiI0IiwicGFyY19wZXJmX2lkIjpudWxsfQ.wUlZhr9y3NEOUdMvQNIqtkISqUN45wBxQEtfJ1pUVfU"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Inst-Codigo",
+                "value": "15059"
+              },
+              {
+                "key": "Origin",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br"
+              },
+              {
+                "key": "Referer",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br/"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-site"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "Usua-Tipo-Id",
+                "value": "2"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"macOS\""
+              }
+            ],
+            "url": {
+              "raw": "{{local3000}}/directors/1",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "directors",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Director movies",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyODIyMDI0LWZhMjNmNjBhNGRhZWUzYmNlZGU4YWJiMDU2OTMzOGNiIiwiaXNzIjoiaHR0cDpcL1wvd3d3LnBsdXJpY29ubmVjdC5jb20uYnIiLCJhdWQiOiJodHRwOlwvXC93d3cucGx1cmljb25uZWN0LmNvbS5iciIsImV4cCI6MTc3NjI4OTUyMywicGFydG5lcl9pZCI6MTYsImluc3RfY29kaWdvIjoiMTUxMjMiLCJ1c3VhX2lkIjoiMjgyMjAyNCIsImluc3RfdXN1YV9pZCI6IjI3NjM4OTciLCJ1c3VhX3RpcG9faWQiOiI0IiwicGFyY19wZXJmX2lkIjpudWxsfQ.wUlZhr9y3NEOUdMvQNIqtkISqUN45wBxQEtfJ1pUVfU"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Inst-Codigo",
+                "value": "15059"
+              },
+              {
+                "key": "Origin",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br"
+              },
+              {
+                "key": "Referer",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br/"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-site"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "Usua-Tipo-Id",
+                "value": "2"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"macOS\""
+              }
+            ],
+            "url": {
+              "raw": "{{local3000}}/directors/1/movies",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "directors",
+                "1",
+                "movies"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Director Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Quentin Tarantino\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local3000}}/directors/4",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "directors",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Director Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyODIyMDI0LWZhMjNmNjBhNGRhZWUzYmNlZGU4YWJiMDU2OTMzOGNiIiwiaXNzIjoiaHR0cDpcL1wvd3d3LnBsdXJpY29ubmVjdC5jb20uYnIiLCJhdWQiOiJodHRwOlwvXC93d3cucGx1cmljb25uZWN0LmNvbS5iciIsImV4cCI6MTc3NjI4OTUyMywicGFydG5lcl9pZCI6MTYsImluc3RfY29kaWdvIjoiMTUxMjMiLCJ1c3VhX2lkIjoiMjgyMjAyNCIsImluc3RfdXN1YV9pZCI6IjI3NjM4OTciLCJ1c3VhX3RpcG9faWQiOiI0IiwicGFyY19wZXJmX2lkIjpudWxsfQ.wUlZhr9y3NEOUdMvQNIqtkISqUN45wBxQEtfJ1pUVfU"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Inst-Codigo",
+                "value": "15059"
+              },
+              {
+                "key": "Origin",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br"
+              },
+              {
+                "key": "Referer",
+                "value": "https://launcher.dev-estudoplay.pluriescolar.com.br/"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-site"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "Usua-Tipo-Id",
+                "value": "2"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"macOS\""
+              }
+            ],
+            "url": {
+              "raw": "{{local3000}}/directors/3",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "directors",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Movies Requests",
+      "item": [
+        {
+          "name": "Create Movies",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Fight Club\",\r\n  \"description\": \"Fight Club is is a dark, satirical drama exploring male alienation, consumerism, and identity.\",\r\n  \"releaseYear\": 1999,\r\n  \"genre\": \"thriller\",\r\n  \"directorId\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/movies",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "movies"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find All Movies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local3000}}/movies",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "movies"
+              ],
+              "query": [
+                {
+                  "key": "genre",
+                  "value": "Musical",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "title",
+                  "value": "inception",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "releaseYear",
+                  "value": "2010",
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Movies By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local3000}}/movies/2",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "movies",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Movies Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Matrix\",\r\n  \"description\": \"O jovem programador Thomas Anderson é atormentado por estranhos pesadelos em que está sempre conectado por cabos a um imenso sistema de computadores do futuro.\",\r\n  \"releaseYear\": 1999,\r\n  \"genre\": \"ficção científica\",\r\n  \"directorId\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local3000}}/movies/3",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "movies",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Movies Deletar",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{local3000}}/movies/ 4",
+              "host": [
+                "{{local3000}}"
+              ],
+              "path": [
+                "movies",
+                " 4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
