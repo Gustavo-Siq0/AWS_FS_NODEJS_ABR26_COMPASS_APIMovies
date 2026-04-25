@@ -166,7 +166,14 @@ O Docker Compose configura:
 
 ## 📌 Versão
 
-Nós usamos [SemVer](http://semver.org/) para controle de versão. Para as versões disponíveis, observe as [tags neste repositório](https://github.com/Gustavo-Siq0/AWS_FS_NODEJS_ABR26_COMPASS_APIMovies/tags).
+Foi usado [SemVer](http://semver.org/) para controle de versão. Para as versões disponíveis, observe as [tags neste repositório](https://github.com/Gustavo-Siq0/AWS_FS_NODEJS_ABR26_COMPASS_APIMovies/tags).
+
+## 📖 Experiência
+
+Este projeto marcou um passo importante na minha evolução como desenvolvedor. No início do desenvolvimento, conceitos como separação de responsabilidades em camadas (controllers, services, repositories) e a configuração de um ambiente TypeScript do zero ainda exigiam bastante pesquisa e atenção. Ao longo do processo, esses padrões foram se tornando mais naturais e a tomada de decisões ficou progressivamente mais fluida.
+A integração com o Prisma ORM trouxe um contato mais maduro com bancos de dados relacionais — desde a modelagem do schema e definição de relacionamentos até a criação de migrations e a escrita de queries tipadas. A implementação dos testes unitários com Jest, utilizando mocks do Prisma para isolar a lógica de negócio do banco de dados, foi outro ponto de crescimento significativo: exigiu pensar na arquitetura de forma mais desacoplada e testável.
+No geral, o projeto consolidou habilidades que estavam em construção e abriu espaço para práticas que pretendo levar para os próximos desafios, como validação robusta de entrada, tratamento centralizado de erros e uso consistente de logs descritivos.
+Realmente faz jus ao nome, um desafio! apesar das dificuldades, foi henriquecedor fazer esse projeto, me sinto realizado pelo conhecimento aprendido e aplicado, agradeço imensamente aos mestres Jailson e William todos os ensinamentos nos Workshops, a Ana com seu carisma todo o carinho e as dúvidas tiradas, agradeço demais a oportunidade. 
 
 ## ✒️ Autores
 
