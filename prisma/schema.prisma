@@ -29,5 +29,6 @@ model Movie {
   directorId  Int
 
   director    Director @relation(fields: [directorId], references: [id])
+  @@unique([title, releaseYear, directorId])
   @@map("movies")
 }

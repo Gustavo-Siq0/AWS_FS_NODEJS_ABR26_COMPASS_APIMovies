@@ -31,6 +31,10 @@ export class DirectorController {
 
   async findOne(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid director ID. Must be a number" });
+      return;
+    }
     console.info(`[DirectorController] GET /directors/${id} - request received`);
     try {
       const director = await directorService.findDirectorById(id);
@@ -42,6 +46,10 @@ export class DirectorController {
 
   async findMovies(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid director ID. Must be a number" });
+      return;
+    }
     console.info(`[DirectorController] GET /directors/${id}/movies - request received`);
     try {
       const movies = await directorService.findMoviesByDirector(id);
@@ -59,6 +67,10 @@ export class DirectorController {
 
   async update(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid director ID. Must be a number" });
+      return;
+    }
     console.info(`[DirectorController] PUT /directors/${id} - request received`);
     try {
       const director = await directorService.updateDirector(id, req.body);
@@ -71,6 +83,10 @@ export class DirectorController {
 
   async remove(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid director ID. Must be a number" });
+      return;
+    }
     console.info(`[DirectorController] DELETE /directors/${id} - request received`);
     try {
       await directorService.deleteDirector(id);

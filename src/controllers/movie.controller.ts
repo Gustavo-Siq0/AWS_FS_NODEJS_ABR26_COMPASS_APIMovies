@@ -24,6 +24,13 @@ export class MovieController {
   async findAll(req: Request, res: Response, next: NextFunction): Promise<void> {
     console.info("[MovieController] GET /movies - request received");
     try {
+      if (req.query.releaseYear) {
+        const year = Number(req.query.releaseYear);
+        if (isNaN(year) || !Number.isInteger(year)) {
+          res.status(400).json({ error: "releaseYear must be a valid integer" });
+          return;
+        }
+      }
       const filters: MovieFilters = {
         ...(req.query.title && { title: req.query.title as string }),
         ...(req.query.genre && { genre: req.query.genre as string }),
@@ -40,6 +47,10 @@ export class MovieController {
 
   async findOne(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid movie ID. Must be a number" });
+      return;
+    }
     console.info(`[MovieController] GET /movies/${id} - request received`);
     try {
       const movie = await movieService.findMovieById(id);
@@ -51,6 +62,10 @@ export class MovieController {
 
   async update(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid movie ID. Must be a number" });
+      return;
+    }
     console.info(`[MovieController] PUT /movies/${id} - request received`);
     try {
       const movie = await movieService.updateMovie(id, req.body);
@@ -63,6 +78,10 @@ export class MovieController {
 
   async remove(req: Request<IdParams>, res: Response, next: NextFunction): Promise<void> {
     const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) {
+      res.status(400).json({ message: "Invalid movie ID. Must be a number" });
+      return;
+    }
     console.info(`[MovieController] DELETE /movies/${id} - request received`);
     try {
       await movieService.deleteMovie(id);
